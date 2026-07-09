@@ -1,0 +1,17 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo verde Agrogen con esquinas redondeadas -->
+  <rect width="100" height="100" rx="22" fill="#3d8b3d"/>
+
+  <!-- Diseño interior blanco - dos formas orgánicas de hoja/brote -->
+  <!-- Elemento izquierdo principal - curva amplia de planta -->
+  <path d="M 26 76
+           C 24 56, 34 33, 58 20
+           C 44 38, 40 57, 47 76 Z"
+        fill="white" opacity="0.97"/>
+
+  <!-- Elemento derecho - hoja secundaria -->
+  <path d="M 54 57
+           C 58 44, 72 37, 77 47
+           C 70 44, 61 50, 58 66 Z"
+        fill="white" opacity="0.97"/>
+</svg>
